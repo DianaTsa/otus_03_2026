@@ -1,18 +1,17 @@
-from figure import Figure
+from src.figure import Figure
 import math
 
+
 class Circle(Figure):
-    def __init__(self, R):
-        if R <= 0:
+    def __init__(self, r):
+        if r <= 0:
             raise ValueError("Радиус круга должен быть положительным числом")
-
-        self.R = R
-
-    @property
-    def get_area(self):
-        return math.pi * self.R ** 2
+        self.r = r
 
     @property
-    def get_perimeter(self):
-        return 2 * math.pi * self.R
+    def area(self):
+        return math.pi * self.r ** 2
 
+    @property
+    def perimeter(self):
+        return 2 * math.pi * self.r

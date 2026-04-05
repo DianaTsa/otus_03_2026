@@ -1,15 +1,18 @@
 from abc import ABC, abstractmethod
 
+
 class Figure(ABC):
+    @property
     @abstractmethod
-    def get_area(self):
+    def area(self):
         pass
 
+    @property
     @abstractmethod
-    def get_perimeter(self):
+    def perimeter(self):
         pass
 
     def add_area(self, other_figure):
         if not isinstance(other_figure, Figure):
-            raise ValueError("Should fe a figure")
-        return self.get_area + other_figure.get_area
+            raise ValueError("Should be a Figure")
+        return self.area + other_figure.area

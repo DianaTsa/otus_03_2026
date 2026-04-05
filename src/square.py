@@ -8,4 +8,3 @@ class Square(Rectangle):
         super().__init__(side_a, side_a)
 
 
-
